@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chemistry Tests — JEEGOAT Chemistry</title>
+  <meta name="description" content="Practice free Chemistry sample papers for JEE (Mains + Advanced), NEET & MHT-CET with instant scoring and solutions." />
+  <link rel="icon" type="image/png" href="assets/jeegoat-logo-trimmed.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="JEEGOAT Chemistry">
+        <img src="assets/jeegoat-logo-trimmed.png" alt="JEEGOAT Chemistry" class="brand-logo" />
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#programs">Tuitions</a>
+        <a href="index.html#videos">Videos</a>
+        <a href="index.html#reels">Reels</a>
+        <a href="index.html#testimonials">Testimonials</a>
+        <a href="test.html" class="nav-active">Test</a>
+        <a href="faqs.html">FAQs</a>
+        <button class="btn btn-primary btn-sm nav-cta-mobile" data-open-demo>Book Free Demo</button>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm nav-cta-desktop" data-open-demo>Book Free Demo</button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER (resillience.in/test/Chemistry style) -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="hero-eyebrow">Practice Tests</span>
+        <h1 class="page-title">Chemistry <span class="text-blue">Sample Papers</span></h1>
+        <p class="page-subtitle">Attempt quick JEE / NEET / MHT-CET mock tests with instant score &amp; solutions.</p>
+      </div>
+    </section>
+
+    <!-- SAMPLE PAPER CARDS -->
+    <section class="section section-tint" id="testListSection">
+      <div class="container">
+        <div class="programs-grid" id="sampleTestsGrid"></div>
+      </div>
+    </section>
+
+    <!-- LIVE INTERACTIVE QUIZ RUNNER (shown when user clicks Start Test) -->
+    <section class="section section-tint" id="quizSection" hidden>
+      <div class="container quiz-wrap">
+        <div class="quiz-head">
+          <div>
+            <button type="button" class="quiz-back" id="quizBackBtn">← All Sample Papers</button>
+            <h2 id="quizTitle">Chemistry Sample Paper</h2>
+          </div>
+          <div class="quiz-timer" id="quizTimer">15:00</div>
+        </div>
+
+        <div class="quiz-card" id="quizCard"></div>
+
+        <div class="quiz-nav">
+          <button type="button" class="btn btn-outline btn-sm" id="quizPrevBtn">‹ Previous</button>
+          <span class="quiz-progress" id="quizProgress">Question 1 of 5</span>
+          <button type="button" class="btn btn-primary btn-sm" id="quizNextBtn">Next ›</button>
+          <button type="button" class="btn btn-gold btn-sm" id="quizSubmitBtn" hidden>Submit Test</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT SUMMARY -->
+    <section class="section section-tint" id="quizResultSection" hidden>
+      <div class="container quiz-wrap">
+        <div class="quiz-result-box" id="quizResultBox"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-plate">
+          <img src="assets/jeegoat-logo-trimmed.png" alt="JEEGOAT Chemistry" class="footer-logo" />
+        </div>
+        <div class="footer-socials">
+          <a href="https://youtube.com/@resillience?si=9Kp9x4WMlnFEuXQZ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/resillience.in/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#programs">Tuitions</a></li>
+          <li><a href="index.html#videos">Videos</a></li>
+          <li><a href="index.html#reels">Reels</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="test.html">Test</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact" id="footerContact"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="yearNow">2026</span> JEEGOAT Chemistry. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- DEMO MODAL -->
+  <div class="modal-backdrop" id="demoModal" hidden aria-modal="true" role="dialog" aria-label="Book Free Demo">
+    <div class="modal-box modal-demo">
+      <button class="modal-close" data-close-modal="demoModal" aria-label="Close">×</button>
+      <div class="modal-demo-header">
+        <img src="assets/jeegoat-logo-trimmed.png" alt="JEEGOAT Chemistry" class="modal-logo" />
+        <h3>Book a <span class="text-blue">Free Demo</span></h3>
+      </div>
+      <form id="modalDemoForm">
+        <label class="field"><span>Student / Parent Name</span><input type="text" name="name" placeholder="Full name" required /></label>
+        <label class="field"><span>Mobile / WhatsApp</span><input type="tel" name="phone" placeholder="+91 98765 43210" required /></label>
+        <div class="field-row">
+          <label class="field"><span>Exam</span><select name="exam"><option value="JEE (Mains + Advanced)">JEE</option><option value="NEET">NEET</option><option value="MHT-CET">MHT-CET</option></select></label>
+          <label class="field"><span>Class</span><select name="grade"><option value="Class 11">Class 11</option><option value="Class 12">Class 12</option><option value="Dropper">Dropper</option></select></label>
+        </div>
+        <label class="field"><span>Program</span><select name="program" id="modalProgramSelect"><option value="1-on-1 Live Online">1-on-1 Live Online</option><option value="Full Exam Prep">Full Exam Prep</option><option value="Weak Topic Sprints">Weak Topic Sprints</option></select></label>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Submit Request</button>
+        <p class="form-note" id="modalFormStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/test.js"></script>
+</body>
+</html>
