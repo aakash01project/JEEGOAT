@@ -36,13 +36,30 @@
       const open = navLinks.classList.toggle("open");
       hamburger.setAttribute("aria-expanded", String(open));
     });
-    navLinks.querySelectorAll("a, button").forEach((el) =>
+    navLinks.querySelectorAll("a, .nav-cta-mobile").forEach((el) =>
       el.addEventListener("click", () => {
         navLinks.classList.remove("open");
         hamburger.setAttribute("aria-expanded", "false");
       })
     );
   }
+
+  // ── Tuitions Dropdown (works on click/tap & closes on outside click) ──
+  document.querySelectorAll(".nav-dropdown").forEach((dd) => {
+    const btn = dd.querySelector(".nav-drop-btn");
+    if (!btn) return;
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isOpen = dd.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+    });
+  });
+  document.addEventListener("click", () => {
+    document.querySelectorAll(".nav-dropdown.open").forEach((dd) => {
+      dd.classList.remove("open");
+      dd.querySelector(".nav-drop-btn")?.setAttribute("aria-expanded", "false");
+    });
+  });
 
   // ── Milestones Count-Up ──
   const milestonesGrid = document.getElementById("milestonesGrid");
